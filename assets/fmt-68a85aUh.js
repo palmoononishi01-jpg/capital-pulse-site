@@ -1,0 +1,1 @@
+import{a as e,i as t,t as n}from"./format-CPeNmAc9.js";function r(r,i,a,o=!0){return i==null?`—`:!r||r.unit===`score`?t(i,0,a,o):r.unit===`bp`?n(i,a,o):e(i,2,a,o)}export{r as t};
